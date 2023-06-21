@@ -7,3 +7,8 @@
 
 ![image](https://github.com/fuckys/yid/assets/131638044/9069c6af-0366-4885-a536-42836acb8a13)
 ![image](https://github.com/fuckys/yid/assets/131638044/ccc8da9a-1bed-462b-81aa-41d82b505e2d)
+
+![image](https://github.com/fuckys/yid/assets/131638044/e170f31e-404c-4ceb-8cee-80f8444524b3)
+![image](https://github.com/fuckys/yid/assets/131638044/00490a19-d58a-4ce4-884c-9f006b773933)
+
+![image](https://github.com/fuckys/yid/assets/131638044/e34bf261-190c-4f48-a29b-784d931ef1cb)
