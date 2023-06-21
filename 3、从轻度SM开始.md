@@ -11,3 +11,4 @@
 
 ![image](https://github.com/fuckys/yid/assets/131638044/6cfc8728-a320-4ff9-bfdd-dae76827af95)
 
+![image](https://github.com/fuckys/yid/assets/131638044/9666f254-f16b-4ca1-ab8a-dd1f3b97d046)
