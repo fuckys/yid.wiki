@@ -12,3 +12,10 @@
 ![image](https://github.com/fuckys/yid/assets/131638044/6cfc8728-a320-4ff9-bfdd-dae76827af95)
 
 ![image](https://github.com/fuckys/yid/assets/131638044/9666f254-f16b-4ca1-ab8a-dd1f3b97d046)
+
+![image](https://github.com/fuckys/yid/assets/131638044/35631d7d-b6e7-459f-805d-6cd9fec714e7)
+![image](https://github.com/fuckys/yid/assets/131638044/4db37ff7-98d1-438e-8adf-795cebd7ccf7)
+
+![image](https://github.com/fuckys/yid/assets/131638044/b3151fc0-1ba8-4010-ba8a-17f51e1f0ce2)
+![image](https://github.com/fuckys/yid/assets/131638044/fb38d936-4932-43b7-9a3a-1acee01ba80c)
+
